@@ -1,0 +1,419 @@
+{
+  "name": "San Marino",
+  "slug": "san-marino",
+  "iso2": "SM",
+  "accent": "#5EB6E4",
+  "capital": "San Marino",
+  "officialName": "Republic of San Marino",
+  "tagline": "Congress of State desks for the Captains Regent",
+  "population": "About 34,000",
+  "departmentsOnline": 6,
+  "languages": [
+    "Italian"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "Names the Captains Regent Gerardo Giovagnoli and William Casali",
+    "Uses the Congress of State rather than a prime-ministerial template",
+    "Routes by castello, from San Marino and Serravalle to Borgo Maggiore and Domagnano"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "internal",
+    "territory",
+    "industry"
+  ],
+  "nationalFocus": "Castello counters into the Congress of State secretariats.",
+  "geo": {
+    "levels": [
+      "Castello",
+      "Curazia",
+      "Locality"
+    ],
+    "regions": [
+      {
+        "name": "San Marino",
+        "districts": [
+          {
+            "name": "Città",
+            "areas": [
+              "Centro",
+              "Murata"
+            ]
+          },
+          {
+            "name": "Cà Berlone",
+            "areas": [
+              "Cà Berlone",
+              "Casole"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Serravalle",
+        "districts": [
+          {
+            "name": "Serravalle",
+            "areas": [
+              "Dogana",
+              "Galazzano"
+            ]
+          },
+          {
+            "name": "Falciano",
+            "areas": [
+              "Falciano",
+              "Valgiurata"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Borgo Maggiore",
+        "districts": [
+          {
+            "name": "Borgo",
+            "areas": [
+              "Borgo",
+              "Ventoso"
+            ]
+          },
+          {
+            "name": "Cailungo",
+            "areas": [
+              "Cailungo",
+              "Valdragone"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Domagnano",
+        "districts": [
+          {
+            "name": "Domagnano",
+            "areas": [
+              "Domagnano",
+              "Torraccia"
+            ]
+          },
+          {
+            "name": "Paderna",
+            "areas": [
+              "Paderna",
+              "Ca' Giannino"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic with two Captains Regent as joint heads of state, elected by the Great and General Council for a six-month term. The Congress of State is the executive.",
+  "executive": "Captains Regent Gerardo Giovagnoli and William Casali hold office for the current semester. Luca Beccari is Secretary of State for Foreign and Political Affairs. Checked 2 December 2026.",
+  "repoDescription": "San Marino citizen desk for the Congress of State and Captains Regent Gerardo Giovagnoli and William Casali, including the health, education and finance secretariats.",
+  "sources": [
+    "https://www.consigliograndeegenerale.sm/",
+    "https://en.wikipedia.org/wiki/Congress_of_State"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Secretariat of State for Health",
+      "icon": "Stethoscope",
+      "description": "The health secretariat of the Congress of State, covering the social-security health cover and the public hospital residents use.",
+      "services": [
+        {
+          "name": "Health-cover check",
+          "description": "Check the social-security health cover recorded for a resident."
+        },
+        {
+          "name": "Hospital booking",
+          "description": "Ask the public hospital for a specialist booking."
+        },
+        {
+          "name": "Social-security contribution query",
+          "description": "Ask why a health contribution is missing."
+        }
+      ],
+      "commonIssues": [
+        "Cover still tied to an old castello",
+        "Booking has no referring-doctor note",
+        "Contribution posted under an old employer"
+      ],
+      "documentTips": [
+        "The identity document is required.",
+        "The hospital looks for that note."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check social-security health cover",
+          "steps": [
+            {
+              "title": "Name the castello",
+              "body": "Città and Dogana are different counters."
+            },
+            {
+              "title": "Keep the note",
+              "body": "An unsigned slip is not a booking."
+            },
+            {
+              "title": "Quote the month",
+              "body": "The office will not review a whole career in one visit."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Secretariat of State for Education and Culture",
+      "icon": "GraduationCap",
+      "description": "The education and culture secretariat for schools, culture and the university relationship.",
+      "services": [
+        {
+          "name": "School place",
+          "description": "Ask for a place in a public school for the castello of residence."
+        },
+        {
+          "name": "Certificate copy",
+          "description": "Request a school certificate. The office records the request against your file."
+        },
+        {
+          "name": "Culture-grant status",
+          "description": "Check a culture-grant file already lodged."
+        }
+      ],
+      "commonIssues": [
+        "School says the curazia is outside its area",
+        "Certificate name differs from the identity document",
+        "Status request missing the file number"
+      ],
+      "documentTips": [
+        "The birth record and the parent's identity are required.",
+        "Quote the school and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask for a school place",
+          "steps": [
+            {
+              "title": "Name the curazia",
+              "body": "Borgo and Serravalle do not share one roll."
+            },
+            {
+              "title": "Match the identity document",
+              "body": "A later name change needs the civil paper."
+            },
+            {
+              "title": "Use the acknowledgement",
+              "body": "The secretariat will not search on a first name alone."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Secretariat of State for Finance and Budget",
+      "icon": "Banknote",
+      "description": "The finance and budget secretariat for tax files and the budget papers businesses are asked to show.",
+      "services": [
+        {
+          "name": "Tax-file update",
+          "description": "Update a tax file when a shop changes castello."
+        },
+        {
+          "name": "Clearance request",
+          "description": "Request a clearance a public body has asked for."
+        },
+        {
+          "name": "Receipt copy",
+          "description": "Ask for a copy of a payment already made."
+        }
+      ],
+      "commonIssues": [
+        "File still shows the old curazia",
+        "Clearance older than the body's window",
+        "Copy requested without the month"
+      ],
+      "documentTips": [
+        "Bring the identity document and the business paper.",
+        "Quote the tax number and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Update a tax file",
+          "steps": [
+            {
+              "title": "Change the castello",
+              "body": "Invoices that use the old address are queried."
+            },
+            {
+              "title": "Quote the tax number",
+              "body": "A shop name is not unique."
+            },
+            {
+              "title": "Give the month",
+              "body": "The office will not search a whole year on a first name."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "internal",
+      "name": "Secretariat of State for Internal Affairs",
+      "icon": "Landmark",
+      "description": "The internal-affairs secretariat for civil status, residence and the castello papers that start locally.",
+      "services": [
+        {
+          "name": "Residence certificate",
+          "description": "Ask the castello for a residence certificate."
+        },
+        {
+          "name": "Civil-status copy",
+          "description": "Order a birth or marriage extract."
+        },
+        {
+          "name": "Identity-document status",
+          "description": "Ask about an identity document already applied for."
+        }
+      ],
+      "commonIssues": [
+        "Certificate rejected as too old",
+        "Extract spelling differs from the identity document",
+        "Status request missing the application number"
+      ],
+      "documentTips": [
+        "It should state the castello and the date.",
+        "Say whether you need the original entry."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a residence certificate",
+          "steps": [
+            {
+              "title": "Use the right castello",
+              "body": "Città will not certify a Dogana address."
+            },
+            {
+              "title": "Say which version",
+              "body": "The wrong version is a second fee."
+            },
+            {
+              "title": "Use the acknowledgement",
+              "body": "The office will not search on a first name alone."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "territory",
+      "name": "Secretariat of State for Territory and Environment",
+      "icon": "Mountain",
+      "description": "The territory secretariat for planning, environment and agriculture inside the republic's small land area.",
+      "services": [
+        {
+          "name": "Planning-file status",
+          "description": "Ask about a planning file for a plot."
+        },
+        {
+          "name": "Agriculture listing",
+          "description": "List a small holding with the territory office."
+        },
+        {
+          "name": "Environmental note",
+          "description": "Ask whether a small work needs an environmental note."
+        }
+      ],
+      "commonIssues": [
+        "Status request missing the plot number",
+        "Holding described only as below the tower",
+        "Request sent without a sketch"
+      ],
+      "documentTips": [
+        "Quote the plot and the castello.",
+        "Name the curazia and the crop."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check a planning file",
+          "steps": [
+            {
+              "title": "Quote the plot",
+              "body": "A curazia nickname can match more than one site."
+            },
+            {
+              "title": "Name the curazia",
+              "body": "The office files by curazia."
+            },
+            {
+              "title": "Wait for the written note",
+              "body": "Do not start the work on a verbal answer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "industry",
+      "name": "Secretariat of State for Industry and Crafts",
+      "icon": "Factory",
+      "description": "The industry secretariat for craft businesses, company papers and the economic-activity licences.",
+      "services": [
+        {
+          "name": "Activity-licence application",
+          "description": "Apply for an economic-activity licence."
+        },
+        {
+          "name": "Company-file update",
+          "description": "Update a company file when the workshop changes castello."
+        },
+        {
+          "name": "Craft-register extract",
+          "description": "Request an extract showing a craft business is on the register."
+        }
+      ],
+      "commonIssues": [
+        "Licence name differs from the identity document",
+        "Old castello still on the certificate",
+        "Extract requested without the register number"
+      ],
+      "documentTips": [
+        "The identity document and the workshop address must match.",
+        "File the new address."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for an activity licence",
+          "steps": [
+            {
+              "title": "Match the identity",
+              "body": "A trading name is not enough on its own."
+            },
+            {
+              "title": "File the move",
+              "body": "Invoices should then use the new address."
+            },
+            {
+              "title": "Quote the number",
+              "body": "A trading name can match more than one workshop."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
